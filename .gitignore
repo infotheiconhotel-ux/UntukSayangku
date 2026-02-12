@@ -1,34 +1,136 @@
-# Gradle files
-.gradle/
-build/
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day!</title>
+    <style>
+        :root {
+            --primary-pink: #ff4d6d;
+            --soft-pink: #fff0f3;
+            --dark-red: #c9184a;
+        }
 
-# Local configuration file (sdk path, etc)
-local.properties
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--soft-pink);
+            color: #333;
+            margin: 0;
+            text-align: center;
+            scroll-behavior: smooth;
+        }
 
-# Log/OS Files
-*.log
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(255, 77, 109, 0.1), rgba(255, 77, 109, 0.1)), 
+                        url('https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&q=80');
+            background-size: cover;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        }
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+        h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        p { font-size: 1.2rem; }
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+        /* Galeri Foto */
+        .gallery {
+            padding: 50px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
 
-# Keystore files
-*.jks
-*.keystore
+        .photo-card {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+        .photo-card:hover { transform: scale(1.05); }
 
-# Android Profiling
-*.hprof
+        .photo-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        /* Surat Romantis */
+        .love-letter {
+            background: white;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            line-height: 1.8;
+            border-left: 5px solid var(--primary-pink);
+        }
+
+        /* Tombol Interaktif */
+        .btn {
+            background-color: var(--primary-pink);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background-color: var(--dark-red); }
+
+        footer { padding: 30px; font-size: 0.9rem; color: #888; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Happy Valentine, [Nama Pasangan]! ❤️</h1>
+        <p>Setiap hari bersamamu adalah anugerah terindah.</p>
+        <br>
+        <a href="#letter" class="btn">Baca Pesanku</a>
+    </header>
+
+    <section class="gallery">
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/300x400" alt="Momen 1">
+            <p>Momen tak terlupakan pertama kita.</p>
+        </div>
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/300x400" alt="Momen 2">
+            <p>Tawa yang selalu kurindukan.</p>
+        </div>
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/300x400" alt="Momen 3">
+            <p>Selamanya bersamamu.</p>
+        </div>
+    </section>
+
+    <section id="letter" class="love-letter">
+        <h2>Surat Untukmu</h2>
+        <p>
+            Hai sayang, <br><br>
+            Aku hanya ingin bilang terima kasih karena sudah ada di hidupku. 
+            Kamu adalah alasan aku tersenyum setiap pagi. Website sederhana ini 
+            hanya sebagian kecil dari rasa sayangku yang besar untukmu. <br><br>
+            Mari buat lebih banyak kenangan indah di tahun 2026 ini!
+        </p>
+        <p><strong>Dengan cinta, <br> [Nama Kamu]</strong></p>
+    </section>
+
+    <footer>
+        Dibuat dengan ❤️ khusus untukmu.
+    </footer>
+
+</body>
+</html>
